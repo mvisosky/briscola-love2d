@@ -4,6 +4,8 @@ The classic Italian trick-taking card game.
 
 Made with LÖVE
 
+Newer version made with Godot available at https://github.com/mvisosky/briscola-godot
+
 ![Main menu with the four opponents: Nonna Rosa, Zio Beppe, Il Professore and Il Conte, the choice between 1 vs 1 and 2 vs 2 with partners, the match length, and the How to play, Options and Quit buttons](docs/screenshots/menu.png)
 
 ## Screenshots
